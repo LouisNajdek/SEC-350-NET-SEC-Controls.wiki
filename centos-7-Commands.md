@@ -2,6 +2,10 @@ Add firewall rule
 
 `firewall-cmd --zone=public --add-port=55555/tcp --permanent`
 
+Set hostname
+
+`hostnamectl set-hostname your-new-hostname`
+
 Add user
 
 `adduser username`
