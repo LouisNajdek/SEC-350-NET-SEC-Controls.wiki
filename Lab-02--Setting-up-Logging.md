@@ -76,3 +76,38 @@ start splunk
 
 restart firewalld
 
+## Adding data to splunk
+
+Settings → Data Inputs → Files and Directories → New Local File and Directory
+
+File or Directory: `/var/log/remote-syslog`
+
+Select a source type of of Operating System->linux_messages_syslog
+
+Select segment 4 of the log path to be the host name example:  /var/log/remote-syslog/hostname.
+
+Create a new index called remote-syslog
+
+When prompted with "Automatic, Select, New", do `select`. in the dropdown pick `linux_messages_syslog`
+
+App context `Apps browser`
+
+Select `segment in path`, segment number `4` 
+
+## Query 
+
+`index="remote=syslog`
+
+## Enable SSH login on fw01
+
+`set service ssh listen-address 10.0.17.124`
+
+commit and save, also change vyos password 
+
+`set system login user [username] authentication plaintext-password [password]`
+
+Generate some logs by sshing from the jump box to vyos, then to web01 from vyos, then send a log test. 
+
+
+
+
