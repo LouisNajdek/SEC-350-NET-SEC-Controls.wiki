@@ -4,7 +4,7 @@
 
 ## Week 1
 
-
+[Lab01-Net configs](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-01--Network-configurations)
 
 ## Week 2
 
