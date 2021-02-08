@@ -1,0 +1,1 @@
+We used a set config file from our professor in order to have structured directories for logs. By changing the initial logging config file, 
