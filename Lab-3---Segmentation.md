@@ -1,4 +1,4 @@
-Configure WKS01
+Configured WKS01 to LAN
 
 ## Add firewall rule to FW01 
 
