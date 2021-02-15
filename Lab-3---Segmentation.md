@@ -76,11 +76,13 @@ DNS: 172.16.200.2`
 
 Change the /etc/rsyslog.d/sec350.conf file ip addresses to 172.16.200.10
 
-###fw01
+### fw01
 
 `set system syslog host 172.16.200.10 facility authpriv level info`
 
 ### fw-mgmt
+
+`set system syslog host 172.16.200.10 facility authpriv level info`
 
 
 
