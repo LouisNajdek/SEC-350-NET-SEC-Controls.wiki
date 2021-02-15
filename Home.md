@@ -16,3 +16,5 @@
 ## Week 3
 
 [Lab 03 - fw-mgmt setup, fw01 LAN rule, move log01](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-3---Segmentation)
+
+[Standardize Time Zones](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Standardize-Timezones)
