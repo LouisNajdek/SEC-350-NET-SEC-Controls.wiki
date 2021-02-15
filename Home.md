@@ -4,7 +4,7 @@
 
 ## Week 1
 
-[Lab01-Net configs](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-01--Network-configurations)
+* [Lab01-Net configs](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-01--Network-configurations)
 
 ## Week 2
 
@@ -15,6 +15,6 @@
 
 ## Week 3
 
-[Lab 03 - fw-mgmt setup, fw01 LAN rule, move log01](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-3---Segmentation)
+* [Lab 03 - fw-mgmt setup, fw01 LAN rule, move log01](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Lab-3---Segmentation)
 
-[Standardize Time Zones](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Standardize-Timezones)
+* [Standardize Time Zones](https://github.com/LouisNajdek/SEC-350-NET-SEC-Controls/wiki/Standardize-Timezones)
