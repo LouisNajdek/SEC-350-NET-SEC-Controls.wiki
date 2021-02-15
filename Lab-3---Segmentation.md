@@ -17,3 +17,50 @@ commit save
 ` set service dns forwarding allow-from 172.16.150.0/24`
 
 commit save
+
+
+## Config fw-mgmt
+
+`set system host-name fw1-yourname`
+
+`delete interfaces ethernet eth0 address dhcp`
+
+`set interfaces ethernet eth0 address 172.16.150.3/24`
+
+commit + save
+
+`set interfaces ethernet eth0 description sec350-lan`
+
+repeat for eth1 and 2
+
+eth1 = 172.16.150.3/24
+
+eth2= 172.16.200.2/28
+
+gateway and dns
+
+`set protocols static route 0.0.0.0./0 next-hop 172.16.150.2`
+
+`set system name-server 172.16.150.2`
+
+commit and save
+
+`set nat source rule 10 description "NAT FROM MGMT TO LAN"
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 172.16.200.0/28`
+
+`set nat source rule 10 translation address masquerade`
+
+commit and save
+
+`set service dns forwarding listen-address 172.16.200.2`
+
+`set service dns forwarding allow-from 172.16.200.0/28`
+
+commit and save
+
+
+
+
