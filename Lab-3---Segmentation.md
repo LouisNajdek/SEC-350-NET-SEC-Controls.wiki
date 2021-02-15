@@ -63,7 +63,7 @@ commit and save
 
 ## Move log01 to MGMT network
 
-change net adapter
+change net adapter (shut server down)
 
 `IP: 172.16.200.10/28
 Gateway:  172.16.200.2
