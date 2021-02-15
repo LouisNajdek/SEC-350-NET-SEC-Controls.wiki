@@ -61,6 +61,14 @@ commit and save
 
 commit and save
 
+## Move log01 to MGMT network
+
+change net adapter
+
+`IP: 172.16.200.10/28
+Gateway:  172.16.200.2
+DNS: 172.16.200.2`	
+
 
 
 
