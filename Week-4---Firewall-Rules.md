@@ -51,4 +51,8 @@ Things using TCP require connections initiated to exit the zone they entered due
 
 `                                     set firewall name DMZ-to-LAN rule 10 DMZ-to-LAN rule 10 protocol udp`
 
+### Troubleshooting
 
+I forgot to allow established connections on fwMGMT on LAn-to-MGMT firewall, which is required due to sustained TCP connections. I realized this by checking the logs folder and using grep with the TCP tag. 
+
+`cat /var/log/messages | grep --color TCP`
