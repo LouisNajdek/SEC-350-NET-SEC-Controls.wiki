@@ -18,6 +18,11 @@ lock firewall down with default drop directive and log violations of firewall ru
 
 `set firewall name WAN-to-DMZ enable-default-log` 
 
+### Assign firewall rules to interface communications
+
+`set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ`
+
+
 ### Allow traffic
 
 `set firewall name WAN-to-DMZ rule 10 action accept` Sets the firewall to be accepting specific traffic
