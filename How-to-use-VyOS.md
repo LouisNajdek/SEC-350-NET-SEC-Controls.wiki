@@ -1,3 +1,4 @@
+
 ## Editing configs
 
 configure
@@ -15,3 +16,10 @@ save
 
 `vyos@vyos-rtr# set system login user jsmith authentication plaintext-password examplepassword`
 
+## View stuff
+
+show interfaces
+
+show firewall name
+
+show zones
