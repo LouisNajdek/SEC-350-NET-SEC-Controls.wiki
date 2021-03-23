@@ -23,3 +23,9 @@ show interfaces
 show firewall name
 
 show zones
+
+## time zone (very important for logging) 
+
+date
+
+set system time zone America/New_York
