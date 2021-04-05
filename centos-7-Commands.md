@@ -20,3 +20,15 @@ Network config folder
 
 /etc/sysconfig/network-scripts/
 
+sample edits
+
+IPADDR=172.16.1.15
+
+PREFIX=24
+
+GATEWAY=172.16.1.2
+
+DNS1=172.16.1.12
+
+DOMAIN=final.local
+
