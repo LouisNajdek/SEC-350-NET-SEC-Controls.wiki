@@ -16,3 +16,7 @@ Make user admin
 
 `usermod -aG wheel username`
 
+Network config folder
+
+/etc/sysconfig/network-scripts/
+
