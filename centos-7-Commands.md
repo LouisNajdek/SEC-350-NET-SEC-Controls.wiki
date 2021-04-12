@@ -32,3 +32,8 @@ DNS1=172.16.1.12
 
 DOMAIN=final.local
 
+using scp
+
+to pull from a directory
+
+ssh louis@172.16.150.2:/root/cert/carequest.crl
