@@ -36,7 +36,7 @@ using scp
 
 to pull from a directory
 
-ssh louis@172.16.150.2:/root/cert/carequest.crl
+sch louis@172.16.150.2:/root/cert/carequest.crl .
 
 scp by port
 
