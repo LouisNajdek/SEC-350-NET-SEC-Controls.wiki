@@ -1,6 +1,6 @@
 A vyos firewall rule for port forwarding http will look like 
 
-rule 10 {
+nat destination rule 10 {
 
          description "port forward"
 
